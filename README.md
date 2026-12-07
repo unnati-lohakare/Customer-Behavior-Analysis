@@ -149,7 +149,7 @@ Customer-Behavior-Analysis/
 
 **Unnati Lohakare**
 
-Aspiring Data Analyst | Python | SQL | Power BI | Excel
+Data Analyst Fresher | Python | SQL | Power BI | Excel
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/unnati-lohakare)
 - **GitHub:** [View my projects](https://github.com/unnati-lohakare)
